@@ -215,3 +215,18 @@ It is best described as a **natural-language command prompt for bringing Tomcats
 ## Dashboard
 ![Dashboard 1](docs/dashboard1.png)
 ![Dashboard 1](docs/dashboard1.png)
+
+## Install
+
+Clone the repository:
+
+```bash
+git clone https://github.com/pramodmuppala/InfraPilot.git
+```
+
+## Using this project?
+
+If you run this in your own environment, please add yourself to
+[ADOPTERS.md](ADOPTERS.md) with a pull request. Questions and reports of
+how it went are welcome in [Discussions](https://github.com/pramodmuppala/InfraPilot/discussions)
+or as an [issue](https://github.com/pramodmuppala/InfraPilot/issues).
